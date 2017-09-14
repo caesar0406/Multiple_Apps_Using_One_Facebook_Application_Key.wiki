@@ -53,9 +53,9 @@ One way to fix this issue is using "**FacebookUrlSchemeSuffix**".<br />
 This is the scheme tail for Facebook to verify which App sent login request.<br />
 To implement this method, you need to do some adjust with the setting above.<br />
 First, decide one unique key string for your own App identify.<br />
-Then, add the following setting in your info.plist.<br />
+Then, add the following setting in your info.plist.<br /><br />
 \<key\>FacebookUrlSchemeSuffix\</key\><br />
-\<string\>"**Your App identify key string**"\</string\><br />
+\<string\>"**Your App identify key string**"\</string\><br /><br />
 Secondly, adjust the setting above:<br />
 replace "\<string\>fb + "**Your Facebook App ID**"\</string\>" with "\<string\>fb + "**Your Facebook App ID**" + "**Your App identify key string**"\</string\>"<br />
 <br />
