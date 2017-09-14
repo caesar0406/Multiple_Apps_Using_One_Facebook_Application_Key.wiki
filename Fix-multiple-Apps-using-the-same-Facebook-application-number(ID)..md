@@ -41,12 +41,12 @@ This the white scheme list with Facebook App communication.
 \<string\>"**Your Facebook App ID**"\</string\><br />
 \<key\>FacebookDisplayName\</key\><br />
 \<string\>"**Your Login string**"\</string\><br />
-<br /><br />
+<br />
 Replace the bold string with your own setting.<br />
-This is the scheme code for Facebook to call your App back after the Facebook auth 2.0 procedure.<br /><br />
+This is the scheme code for Facebook to call your App back after the Facebook auth 2.0 procedure.<br />
 <br />
 Ignore the real code implementation, your project should be ready for Facebook login.<br />
-However, if your Facebook application number(ID) will face multiple Apps, Facebook will be getting into chaos with the same scheme rule "fb + **Your Facebook App ID**\".<br />
+However, if multiple Apps using the same Facebook application number(ID), Facebook will be getting into chaos with the same scheme rule "fb + **Your Facebook App ID**\" when callback.<br />
 From the Facebook server setting, all your App use the same scheme setting.<br />
 <br />
 One way to fix this issue is using "**FacebookUrlSchemeSuffix**".<br />
